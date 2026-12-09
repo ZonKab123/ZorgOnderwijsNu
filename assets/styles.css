@@ -484,12 +484,17 @@ strong { font-weight: 600; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid li { margin: .4rem 0; }
 .footer-grid address { font-style: normal; line-height: 1.7; font-size: .95rem; }
-.foot-brand img { width: 74px; height: 74px; background: #fff; border-radius: 16px; padding: 6px; }
+.foot-brand img { width: 96px; height: 96px; background: #fff; border-radius: 18px; padding: 8px; }
 .foot-brand p { margin-top: 1rem; }
-.partners { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .6rem; align-items: center; }
+.partners { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; align-items: center; }
 .partners span { background: rgba(255,255,255,.1); border-radius: var(--pill); padding: .3rem .8rem; font-size: .82rem; }
 .partners img { height: 40px; width: auto; background: #fff; border-radius: 8px; padding: .3rem .5rem; display: block; }
 .partners a { display: block; line-height: 0; }
+.partners .partner-round { width: 96px; height: 96px; border-radius: 50%; background: #fff; padding: 4px; transition: transform .15s ease; }
+.partners .partner-round:hover { transform: scale(1.05); }
+.partners .partner-round img { width: 100%; height: 100%; padding: 0; border-radius: 50%; background: none; object-fit: contain; }
+.partners .partner-wide { width: auto; border-radius: 12px; padding: 8px 10px; }
+.partners .partner-wide img { width: auto; border-radius: 0; }
 .socials { display: flex; gap: .6rem; margin-top: .8rem; }
 .socials a { width: 40px; height: 40px; border-radius: 12px; background: rgba(255,255,255,.1); display: grid; place-items: center; }
 .socials svg { width: 20px; height: 20px; color: #fff; }
@@ -850,11 +855,3 @@ a.circ:focus-visible, a.stat:focus-visible { outline: 3px solid var(--sun); outl
 [data-theme="classic"] .footer-grid h4 { font-weight: 400; font-size: 1.25rem; margin-bottom: 0; }
 .foot-divider { display: none; }
 [data-theme="classic"] .foot-divider { display: block; width: 42px; height: 3px; background: var(--orange); margin: 8px 0 16px; }
-.sns-badge { display: none; }
-[data-theme="classic"] .sns-badge {
-  display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%;
-  background: #fff; color: #1f6b2e; font-family: var(--display); font-weight: 700;
-  font-size: .62rem; text-align: center; line-height: 1.15; padding: 8px; margin-top: .8rem;
-  text-decoration: none; transition: transform .15s ease;
-}
-[data-theme="classic"] .sns-badge:hover { transform: scale(1.05); }
