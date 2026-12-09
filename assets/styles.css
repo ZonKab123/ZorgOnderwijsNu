@@ -254,6 +254,10 @@ strong { font-weight: 600; }
 .card h3 { color: var(--brand-deep); margin-bottom: .4rem; }
 .card p { color: var(--muted); margin-bottom: 0; font-size: .98rem; }
 .card ul, .card ol { color: var(--muted); font-size: .98rem; }
+.vacature p { margin-bottom: 1.4rem; }
+.vacature ul { margin-bottom: 1.4rem; }
+.vacature h3 { margin-top: 2.6rem; margin-bottom: .7rem; }
+.vacature h2 + .form-note { margin-bottom: .4rem; }
 .card .icon {
   width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center;
   margin-bottom: 1rem;
