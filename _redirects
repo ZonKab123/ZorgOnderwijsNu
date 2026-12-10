@@ -1,6 +1,13 @@
 # Doorverwijzingen van de oude WordPress-site naar de nieuwe pagina's (301 = permanent).
 # Netlify past een regel alleen toe als er op dat adres geen bestaand bestand staat.
 
+# Tweede domein zorgenonderwijsnu.nl (met "en") altijd doorsturen naar het hoofddomein.
+# Deze regels staan bovenaan en zijn geforceerd (!), zodat ze ook gelden voor bestaande pagina's.
+https://zorgenonderwijsnu.nl/*      https://www.zorgonderwijsnu.nl/:splat  301!
+http://zorgenonderwijsnu.nl/*       https://www.zorgonderwijsnu.nl/:splat  301!
+https://www.zorgenonderwijsnu.nl/*  https://www.zorgonderwijsnu.nl/:splat  301!
+http://www.zorgenonderwijsnu.nl/*   https://www.zorgonderwijsnu.nl/:splat  301!
+
 # Hoofdpagina's
 /home/*                      /                          301
 /onze-organisatie            /wie-zijn-wij.html          301
