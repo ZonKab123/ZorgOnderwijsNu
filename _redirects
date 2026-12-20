@@ -85,6 +85,9 @@ http://www.zorgenonderwijsnu.nl/*   https://www.zorgonderwijsnu.nl/:splat  301!
 /wp-content/uploads/2026/05/Stg.-ZON-Kwaliteitsbeeld-2025.pdf /documenten/kwaliteitsbeeld-2025.pdf 301
 /wp-content/uploads/2026/05/Stichting-Zorg-en-Onderwijs-Nu-Jaarrekening-2025-getekend.pdf /documenten/jaarrekening-2025.pdf 301
 
+# Logo in de e-mailhandtekeningen van medewerkers (verwijst nog naar de oude WordPress-site)
+/wp-content/uploads/2018/03/71AD7366-21A3-4EC5-82A2-EF8A9630113B-300x300.jpeg /assets/mail/zon-logo-handtekening.jpg 200
+
 # Oude nieuwsberichten
 /nieuwe-groep-op-basisschool-de-krabbenkooi-bergen-op-zoom   /nieuws.html 301
 /nieuwe-groep-op-basisschool-de-krabbenkooi-bergen-op-zoom/* /nieuws.html 301
